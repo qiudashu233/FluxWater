@@ -1,0 +1,264 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FluxWater
+  m_Shader: {fileID: 4800000, guid: b5a1629ce17c933449fc0a9c44abc621, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _ISNEEDTIME_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailWaveTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NoiseTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PreIntegratedGFTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SSRTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WaveFoamTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WaveMainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WaveProfileMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AbsorptionLuminanceStrength: 1
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _BehindWaterDepthStrength: 1
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _CoastlineNormalRange: 8
+    - _CoastlineNormalStrength: 1
+    - _CoastlineScattringDistance: 2000
+    - _CoastlineScattringHeight: 200
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DepthScale: 0.1
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DetailWaveDerivateScale: 1
+    - _DetailWaveNormalScale: 1
+    - _DetailWaveTextureOffsetStrength: 1
+    - _DetailWaveTextureSampleScale: 1
+    - _DetailWaveTextureUVScale: 1
+    - _DetailWaveTimeSpeed: 0.05
+    - _DistancePixelToWaterTopStrength: 1
+    - _DistanceScale: 1
+    - _DistanceX: 0
+    - _DistanceY: 0
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EnvRefractionStrength: 0.35
+    - _EnvSSRBlend: 0.5
+    - _EnvSSRDepthScale: 1
+    - _EnvSSRStrength: 1
+    - _EnvironmentReflections: 1
+    - _FoamScatteringScale: 4
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _IsNeedCoastlineWave: 0
+    - _IsNeedDetail: 0
+    - _IsNeedDetailWave: 0
+    - _IsNeedNoise: 0
+    - _IsNeedTime: 1
+    - _IsNeedWaveFoam: 0
+    - _Metallic: 0
+    - _NoiseMapSampleScale: 1
+    - _NoiseScale: 0.2419
+    - _NoiseTime: 0.7
+    - _OcclusionStrength: 1
+    - _OffsetDxStrengthTWeak: 1
+    - _OffsetDyStrengthTWeak: 1
+    - _OffsetStrength: 0
+    - _Parallax: 0.005
+    - _PhaseGDeepSunHigh: 0.4
+    - _PhaseGDeepSunLow: 0.6
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _Roughness: 0.07
+    - _ScatteredLuminanceStrength: 1
+    - _ScatteringScale: 1
+    - _ShoreWaveScale: 1
+    - _ShoreWaveWidth: 0
+    - _Smoothness: 0.5
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 0
+    - _SurfaceOverlayAlpha: 0.2
+    - _Theta: 0
+    - _TimeOffset: 0
+    - _TimeSpeed: 1
+    - _VolumeDepthStrength: 1
+    - _WaterBehindScale: 1
+    - _WaterDepthUpwardBlend: 1
+    - _WaterRefractionDepthBias: 0
+    - _WaterRefractionDistanceOffset: 0
+    - _WaterRefractionDistanceScale: 4000
+    - _WaterRefractionFar: 1.04
+    - _WaterRefractionNear: 1.1
+    - _WaterRefractionUVStrength: 1
+    - _WaterShallowBlend: 1
+    - _WaterSpecularHorizonDistance: 100000
+    - _WaterSpecularHorizonOffset: 10
+    - _WaveCosFrequency: 1
+    - _WaveCosStrength: 1
+    - _WaveDetailCosFrequency: 1
+    - _WaveDetailCosStrength: 1
+    - _WaveDetailSinFrequency: 1
+    - _WaveDetailSinStrength: 1
+    - _WaveFoamInstensity: 1
+    - _WaveFoamPow: 1
+    - _WaveFoamShallowIntensity: 1
+    - _WaveFoamShallowOffset: 0.05
+    - _WaveFoamShallowScale: 1
+    - _WaveFoamTextureOffsetStrength: 1
+    - _WaveFoamTextureUVScale: 5
+    - _WaveFoamTimeSpeed: 0.05
+    - _WaveForwardTweak: 1
+    - _WaveGroundPrediction: 200
+    - _WaveNormalStrength: 0
+    - _WaveOffsetStrength: 0.1
+    - _WaveProfileAnimationSpeed: 0.75
+    - _WaveProfileDistance: 2.25
+    - _WaveProfileOffsetStrength: 1
+    - _WaveProfileSpeed: 0.9
+    - _WaveProfileWidth: 500
+    - _WaveSinFrequency: 1
+    - _WaveSinStrength: 1
+    - _WaveTextureChoppiness: 0.5
+    - _WaveTextureDecodeHeight: 26.6666
+    - _WaveTextureDecodeNormal: 1
+    - _WaveTextureFoamOffset: -0.5
+    - _WaveTextureFoamScale: 2.79
+    - _WaveTextureHeight: 300
+    - _WaveTextureOffsetZ: 0
+    - _WaveTextureScaleX: 0.000125
+    - _WaveTextureScaleY: 0.000125
+    - _WaveTimeStrength: 0.1
+    - _WorkflowMode: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+    - _SurfaceAbsorption0: {r: 60, g: 130, b: 350, a: 12}
+    - _SurfaceAbsorptionShoreline: {r: 333, g: 270, b: 200, a: 16}
+    - _SurfaceScattering0: {r: 0.09999997, g: 0.21999997, b: 0.29999998, a: 0.0001}
+    - _SurfaceScatteringShoreline: {r: 0.7, g: 0.8, b: 0.29999998, a: 0.0002}
+    - _TestColor: {r: 1, g: 1, b: 1, a: 1}
+    - _WaterSpecular: {r: 0.07, g: 1, b: 5, a: 0}
+    - _WaveFoamColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    - _WorldOffset: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &8355716186626892197
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 9
